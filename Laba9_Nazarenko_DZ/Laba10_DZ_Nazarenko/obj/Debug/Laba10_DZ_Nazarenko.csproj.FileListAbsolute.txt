@@ -1,0 +1,7 @@
+﻿C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Laba10_DZ_Nazarenko\Laba10_DZ_Nazarenko\bin\Debug\Laba10_DZ_Nazarenko.exe.config
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Laba10_DZ_Nazarenko\Laba10_DZ_Nazarenko\bin\Debug\Laba10_DZ_Nazarenko.exe
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Laba10_DZ_Nazarenko\Laba10_DZ_Nazarenko\bin\Debug\Laba10_DZ_Nazarenko.pdb
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Laba10_DZ_Nazarenko\Laba10_DZ_Nazarenko\obj\Debug\Laba10_DZ_Nazarenko.csproj.AssemblyReference.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Laba10_DZ_Nazarenko\Laba10_DZ_Nazarenko\obj\Debug\Laba10_DZ_Nazarenko.csproj.CoreCompileInputs.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Laba10_DZ_Nazarenko\Laba10_DZ_Nazarenko\obj\Debug\Laba10_DZ_Nazarenko.exe
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Laba10_DZ_Nazarenko\Laba10_DZ_Nazarenko\obj\Debug\Laba10_DZ_Nazarenko.pdb
