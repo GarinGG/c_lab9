@@ -1,0 +1,11 @@
+﻿{
+  "version": 2,
+  "dgSpecHash": "Jol3eZsglFA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\asmed\\OneDrive\\Documentos\\c#(ИРСПО)_Леоньтьев\\Nazarenko_ISP-233_Laba9\\Nazarenko_ISP-233_Laba9\\Nazarenko_ISP-233_Laba9.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\asmed\\.nuget\\packages\\htmlagilitypack\\1.12.4\\htmlagilitypack.1.12.4.nupkg.sha512",
+    "C:\\Users\\asmed\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

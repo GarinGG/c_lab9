@@ -1,0 +1,11 @@
+﻿C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\bin\Debug\net8.0\MyClass.deps.json
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\bin\Debug\net8.0\MyClass.dll
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\bin\Debug\net8.0\MyClass.pdb
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\obj\Debug\net8.0\MyClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\obj\Debug\net8.0\MyClass.AssemblyInfoInputs.cache
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\obj\Debug\net8.0\MyClass.AssemblyInfo.cs
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\obj\Debug\net8.0\MyClass.csproj.CoreCompileInputs.cache
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\obj\Debug\net8.0\MyClass.dll
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\obj\Debug\net8.0\refint\MyClass.dll
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\obj\Debug\net8.0\MyClass.pdb
+C:\Users\Student_04\source\repos\Nazarenko_ISP-233_Laba9\MyClass\obj\Debug\net8.0\ref\MyClass.dll

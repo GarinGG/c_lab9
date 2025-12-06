@@ -1,0 +1,2 @@
+﻿C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba9\ConsoleApp1\obj\Debug\DZ.csproj.AssemblyReference.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_ISP-233_Laba9\ConsoleApp1\obj\Debug\DZ.csproj.CoreCompileInputs.cache
